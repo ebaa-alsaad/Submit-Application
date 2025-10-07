@@ -25,4 +25,19 @@ This is a Laravel-based web application that allows users to submit applications
 
 1. Clone the repository:
 ```bash
-git clone 
+git clone https://github.com/ebaa-alsaad/Submit-Application.git
+cd Submit-Application
+composer install
+npm install
+
+Set up environment file
+cp .env.example .env
+ 
+Update .env with your database credentials.
+
+Set mail credentials for email notifications
+
+Run database migrations
+php artisan migrate
+
+php artisan serve
